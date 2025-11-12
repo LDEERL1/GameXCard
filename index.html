@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GameX Card — Дебетовая карта для геймеров</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Press+Start+2P&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="header">
+    <div class="container">
+        <div class="logo">
+            <span>GAME<span style="color: #FF6B00;">X</span></span>
+        </div>
+        <nav class="menu">
+            <a href="#about">О карте</a>
+            <a href="#features">Фичи</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+        <button class="burger-menu" aria-label="Меню">☰</button>
+    </div>
+</header>
+
+    <!-- Баннер -->
+    <section class="banner" data-aos="fade-up" id="about">
+        <div class="container">
+            <h1>GAME<span style="color: #FF6B00;">X</span> CARD</h1>
+            <p>Дебетовая карта, которая превращает твои траты в <span style="color: #FF6B00;">RPG</span></p>
+            <button class="btn" > <a href="#predz" style="text-decoration: none; color:black;"> Хочу карту!</a></button>
+            <div class="card-mockup" data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+                <img src="https://i.postimg.cc/XYGS8hv6/Untitled-1-2.png " width="30%" height="30%" alt="3D-визуализация карты">
+            </div>
+        </div>
+        <div id="particles-js" style="position: absolute; width: 100%; height: 100%; z-index: -1;"></div>
+
+    </section>
+
+    <!-- Фичи -->
+    <section class="features" data-aos="fade-up" id="features">
+        <div class="container">
+            <h2>Почему это круто?</h2>
+            <div class="features-list">
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <h3>Игровая валюта</h3>
+                    <p>1 ₽ = 1 XP. Трать и получай монеты за покупки!</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Уровни и ачивки</h3>
+                    <p>Прокачивай профиль, как в RPG, и получай бонусы.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">👥</div>
+                    <h3>Лиги и дуэли</h3>
+                    <p>Соревнуйся с друзьями за призовые места.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Как это работает -->
+    <section class="how-it-works" data-aos="fade-up">
+        <div class="container">
+            <h2>Как это работает?</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Тратишь</h3>
+                    <p>Оплачивай покупки картой GameX.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Получаешь XP</h3>
+                    <p>За каждую покупку — игровая валюта.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Обмениваешь</h3>
+                    <p>Трать монеты на скины, лутбоксы и призы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="achievements" data-aos="fade-up">
+  <div class="container">
+    <h2>Твой игровой профиль</h2>
+    <div class="profile">
+      <div class="level">
+        <p>Уровень: <span id="level">1</span></p>
+        <div class="progress-bar">
+          <div class="progress" style="width: 20%;"></div>
+        </div>
+      </div>
+      <div class="badges">
+        <div class="badge">🏆 Новичок</div>
+        <div class="badge locked">⚡ Спидранер</div>
+        <div class="badge locked">🎯 Стратег</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Форма предзаказа -->
+    <section class="signup" data-aos="fade-up" id="predz">
+        <div class="container">
+            <h2>Получи карту первым!</h2>
+            <form id="signup-form">
+                <input type="text" placeholder="Твоё имя" required>
+                <input type="email" placeholder="Твой email" required>
+                <button type="submit" class="btn">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+<section class="partners">
+  <div class="container">
+    <h2>Наши партнёры</h2>
+    <div class="partner-logos" style="background-color:#FF6B00;">
+      <img src="https://img.icons8.com/?size=100&id=EbHVF75wnvFb&format=png&color=000000" alt="Steam">
+      <img src="https://img.icons8.com/?size=100&id=44492&format=png&color=000000" alt="Epic Games">
+      <img src="https://img.icons8.com/?size=100&id=12461&format=png&color=000000" alt="PlayStation">
+    </div>
+  </div>
+</section>
+<section class="faq" id="faq">
+  <div class="container">
+    <h2>Частые вопросы</h2>
+    <div class="faq-item">
+      <h3>Как получить игровую валюту?</h3>
+      <p>За каждую покупку картой GameX вы получаете 1 XP за 1 ₽.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Как обменять XP на награды?</h3>
+      <p>Награды доступны в личном кабинете в разделе "Маркетплейс".</p>
+    </div>
+  </div>
+</section>
+
+    <!-- Футер -->
+ <footer class="footer">
+  <div class="container">
+    <p>© 2025 GameX Card. Все права защищены.</p>
+    <div class="social-links">
+      <a href="mailto:llimonkovna@gmail.com">Email</a>
+      <a href="https://t.me/limonadik15">Telegram</a>
+    </div>
+  </div>
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
